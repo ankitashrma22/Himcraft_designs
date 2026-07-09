@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gallery | HimCraft Designs</title>
+
+    <!-- Google Fonts -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/gallery.css">
+
+</head>
+
+<body>
+
+<!--==========================
+        HEADER
+===========================-->
+
+<header>
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+
+            <img src="images/logo.png" alt="HimCraft Designs">
+
+        </a>
+
+        <ul>
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+            <li><a href="services.html">Services</a></li>
+
+            <li><a href="projects.html">Projects</a></li>
+
+            <li><a href="gallery.html" class="active">Gallery</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+<!--==========================
+        HERO
+===========================-->
+
+<section class="page-hero">
+
+    <div class="overlay"></div>
+
+    <div class="content">
+
+        <span>OUR GALLERY</span>
+
+        <h1>Designs That Inspire</h1>
+
+        <p>
+
+            Explore Our Architectural, Interior & Construction Journey
+
+        </p>
+
+    </div>
+
+</section>
+
+<!--==========================
+        GALLERY
+===========================-->
+
+<section class="gallery">
+
+    <div class="heading">
+
+        <span>OUR PORTFOLIO</span>
+
+        <h2>Project Gallery</h2>
+
+    </div>
+
+    <!-- FILTERS -->
+
+    <div class="gallery-filter">
+
+        <button class="filter-btn active" data-filter="all">
+
+            All
+
+        </button>
+
+        <button class="filter-btn" data-filter="house">
+
+            Houses
+
+        </button>
+
+        <button class="filter-btn" data-filter="interior">
+
+            Interiors
+
+        </button>
+
+        <button class="filter-btn" data-filter="construction">
+
+            Construction
+
+        </button>
+
+        <button class="filter-btn" data-filter="commercial">
+
+            Commercial
+
+        </button>
+
+    </div>
+
+    <!-- GALLERY GRID -->
+
+    <div class="gallery-grid">
+
+        <!-- Image 1 -->
+
+        <div class="gallery-item house">
+
+            <img src="images/gallery/gallery1.jpg" alt="Gallery">
+
+            <div class="gallery-overlay">
+
+                <button class="view-image">
+
+                    <i class="fa-solid fa-expand"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Image 2 -->
+
+        <div class="gallery-item interior">
+
+            <img src="images/gallery/gallery2.jpg" alt="Gallery">
+
+            <div class="gallery-overlay">
+
+                <button class="view-image">
+
+                    <i class="fa-solid fa-expand"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Image 3 -->
+
+        <div class="gallery-item construction">
+
+            <img src="images/gallery/gallery3.jpg" alt="Gallery">
+
+            <div class="gallery-overlay">
+
+                <button class="view-image">
+
+                    <i class="fa-solid fa-expand"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Image 4 -->
+
+        <div class="gallery-item commercial">
+
+            <img src="images/gallery/gallery4.jpg" alt="Gallery">
+
+            <div class="gallery-overlay">
+
+                <button class="view-image">
+
+                    <i class="fa-solid fa-expand"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Image 5 -->
+
+        <div class="gallery-item house">
+
+            <img src="images/gallery/gallery5.jpg" alt="Gallery">
+
+            <div class="gallery-overlay">
+
+                <button class="view-image">
+
+                    <i class="fa-solid fa-expand"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Image 6 -->
+
+        <div class="gallery-item interior">
+
+            <img src="images/gallery/gallery6.jpg" alt="Gallery">
+
+            <div class="gallery-overlay">
+
+                <button class="view-image">
+
+                    <i class="fa-solid fa-expand"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!--==========================
+        GALLERY LIGHTBOX
+===========================-->
+
+<div class="gallery-lightbox">
+
+    <span class="close-gallery">
+
+        <i class="fa-solid fa-xmark"></i>
+
+    </span>
+
+    <button class="gallery-prev">
+
+        <i class="fa-solid fa-chevron-left"></i>
+
+    </button>
+
+    <img id="lightboxImage"
+         src="images/gallery/gallery1.jpg"
+         alt="Gallery Image">
+
+    <button class="gallery-next">
+
+        <i class="fa-solid fa-chevron-right"></i>
+
+    </button>
+
+    <div class="image-counter">
+
+        <span id="currentImage">1</span> /
+
+        <span id="totalImages">6</span>
+
+    </div>
+
+</div>
+
+<!--==========================
+        CTA
+===========================-->
+
+<section class="cta">
+
+    <h2>
+
+        Love What You See?
+
+    </h2>
+
+    <p>
+
+        Let's create something extraordinary together.
+
+    </p>
+
+    <a href="contact.html">
+
+        Start Your Project
+
+    </a>
+
+</section>
+
+<!--==========================
+        FOOTER
+===========================-->
+
+<footer>
+
+    <h3>
+
+        HimCraft Designs
+
+    </h3>
+
+    <p>
+
+        © 2025 HimCraft Designs. All Rights Reserved.
+
+    </p>
+
+</footer>
+
+<!--==========================
+        JAVASCRIPT
+===========================-->
+
+<script src="js/gallery.js"></script>
+
+</body>
+
+</html>
